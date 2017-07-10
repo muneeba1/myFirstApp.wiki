@@ -61,11 +61,11 @@ _planing your app_
 * [goals for the week]
 
 Day 1:
-1- Create a paper prototype.
-2- Continue working on prototype/mockup.
-3- Create all the View Controllers/Views/Storyboards.
-4- Start working on the login page.
-5- Continue working on the login Page.
+1- Create prototypes/wireframes.
+2- 
+3- 
+4- Create all the View Controllers/Views/Storyboards.
+5- Finish setting up View controllers and storyboards.
 
 Day 2:
 1- Start the login page.
@@ -94,8 +94,6 @@ Day 5:
 3- ^
 4- ^
 5- Finish working on PT Jobs page.
-
-Creating a prototype. Start making all the view controllers, have a rough product finished by the end of this week hopefully.
 
 #### Week 2
 _finishing a usable build_
