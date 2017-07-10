@@ -139,7 +139,41 @@ Day 5:
 #### Week 3
 * [goals for the week]
 
-Work on the UI.
+Monday:
+1- Work on Profile Page.
+2-
+3-
+4-
+5-
+
+Tuesday:
+1-
+2-
+3-
+4-
+5- Finish Profile Page.
+
+Wednesday:
+1- Start Settings Page.
+2-
+3-
+4-
+5-
+
+Thursday:
+1- Continue on Settings Page.
+2-
+3-
+4-
+5-
+
+Friday:
+1-
+2-
+3-
+4-
+5- Finish Settings Page.
+
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
