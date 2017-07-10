@@ -30,7 +30,7 @@ They will apply to jobs using my app.
 #### Screens
 * [list the different screens used in the app]
 
-Login Screen, Home Screen/Feed, Explore Page, Profile Page, Settings.
+Login Screen, Home Screen/Feed, PT Jobs, Internships, Summer Programs, Profile Page, Settings.
 
 #### External services
 * [list which APIs or external services will your app use?]
@@ -68,15 +68,15 @@ Day 1:
 1- Create a paper prototype.
 2- Continue working on prototype/mockup.
 3- Create all the View Controllers/Views/Storyboards.
-4- Start working on the login page.
-5- Finish login page.
+4- Set up all pages with buttons/labels.
+5- Finish set up.
 
 Day 2:
-1- Work on home screen/feed page setup and UI.
+1- Work on login page.
 2- ^
-3- ^
-4- ^
-5- ^
+3- Finish login page.
+4- Work on home screen/feed page setup and UI.
+5- Finish home screen.
 
 Day 3:
 1- Integrate Indeed API.
