@@ -2,9 +2,6 @@
 
 ### App Design
 
-Maybe an Instagram for jobs? Goes well with the Millennials/Social Media theme. 
-Feed would be suggested jobs they could apply for based on their experience/recent searches. Explore would be the search page/ PT Jobs, Internships, Summer Programs. Profile page would be sort of like a LinkedIn page with a settings button.
-
 #### Objective
 [explain the goal of the app]
 
@@ -72,7 +69,7 @@ Day 1:
 
 Day 2:
 1- Finish the login page.
-2- Work on home screen/feed
+2- Work on home screen
 3- ^
 4- ^
 5- Finish home screen?
