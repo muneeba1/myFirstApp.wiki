@@ -113,32 +113,32 @@ Day 1:
 5- Finish PT Jobs page.
 
 Day 2:
-1- ^
+1- ^ Start Internships Page: Work on API and UI
 2- ^
 3- ^
 4- ^
-5- Finish PT Jobs page.
+5-
 
 Day 3: 
-1- Start Internships Page: Work on API and UI
+1- 
 2- ^
-3- ^
-4- ^
+3- ^ Finish Internships Page.
+4- ^ Start Summer Programs page: API and UI.
 5- ^ 
 
 Day 4:
 1- ^
 2- ^
-3- ^ Finish Internships Page.
-4- ^ Start Summer Programs page: API and UI.
-5- 
+3- ^ 
+4- ^ 
+5- Finish Summer Programs Page.
 
 Day 5:
-1- ^
+1- Polish all the pages/ test everything thoroughly.
 2- ^
 3- ^
 4- ^
-5- Finish Summer Programs Page.
+5- ^
 #### Week 3
 * [goals for the week]
 
