@@ -3,7 +3,8 @@
 ### App Design
 
 Maybe an Instagram for jobs? Goes well with the Millennials/Social Media theme. 
-Feed would be suggested jobs they could apply for based on their experience/recent searches. Explore would be the search page/ PT Jobs, Internships, Summer Programs. Profile page would be sort of like a LinkedIn page with a settings button.
+Feed would be suggested jobs they could apply for based on their experience/recent searches. PT Jobs, Internships, and Summer Programs tabs. Profile page would be sort of like a LinkedIn page with a settings button.
+
 
 #### Objective
 [explain the goal of the app]
@@ -68,35 +69,35 @@ Day 1:
 2- Continue working on prototype/mockup.
 3- Create all the View Controllers/Views/Storyboards.
 4- Start working on the login page.
-5- Continue working on the login Page.
+5- Finish login page.
 
 Day 2:
-1- Finish the login page.
-2- Work on home screen/feed
+1- Work on home screen/feed page setup and UI.
+2- ^
 3- ^
 4- ^
 5- ^
 
 Day 3:
-1- Finish Home Screen?
-2- Start on Explore Page
+1- Integrate Indeed API.
+2- ^
 3- ^
 4- ^
 5- ^
 
 Day 4:
-1- Finish explore page?
-2- Work on API.
-3- ^
-4- ^
-5- ^
-
-Day 5:
 1- ^
 2- ^
 3- ^
 4- ^
-5- Finish working on the API.
+5- Finish API.
+
+Day 5:
+1- Start on PT Jobs Page: API and UI.
+2- ^
+3- ^
+4- ^
+5- ^
 
 Creating a prototype. Start making all the view controllers, have a rough product finished by the end of this week hopefully.
 
@@ -105,55 +106,87 @@ _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
 
 Day 1:
-1- Start on Profile Page.
+1- ^
 2- ^
 3- ^
 4- ^
-5- ^
+5- Finish PT Jobs page.
 
 Day 2:
 1- ^
 2- ^
 3- ^
 4- ^
-5- Finish Profile Page.
+5- Finish PT Jobs page.
 
 Day 3: 
-1- Start Settings Page.
+1- Start Internships Page: Work on API and UI
 2- ^
 3- ^
 4- ^
-5- ^
+5- ^ 
 
 Day 4:
 1- ^
 2- ^
-3- ^
-4- ^
-5- Finish Settings Page.
+3- ^ Finish Internships Page.
+4- ^ Start Summer Programs page: API and UI.
+5- 
 
 Day 5:
-1- Polish the pages.
+1- ^
 2- ^
 3- ^
 4- ^
-5- Finish polishing.
-
+5- Finish Summer Programs Page.
 #### Week 3
 * [goals for the week]
 
-Work on the UI.
+Day 1:
+1- Work on Profile Page.
+2-
+3-
+4-
+5-
+
+Day 2:
+1-
+2-
+3-
+4-
+5- Finish Profile Page.
+
+Day 3:
+1- Work on Settings Page.
+2-
+3-
+4-
+5-
+
+Day 4:
+1- 
+2-
+3-
+4-
+5-
+
+Day 5:
+1-
+2-
+3-
+4-
+5- Finish Settings Page.
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
 
-Try to work on any stretches I had planned.
+Finish all core features.
 
 #### Week 5
 _starting the polish_
 * [goals for the week]
 
-Work more on the UI/functionality.
+Work on UI/Functionality.
 
 #### Week 6
 _submitting to the App Store_
