@@ -19,7 +19,7 @@ High school and college students.
 #### Experience
 [how will your users interact with this app?]
 
-They will apply to jobs using my app.
+1. Apply to jobs.
 
 [Back to top ^](#)
 
@@ -35,7 +35,7 @@ Login Screen, Home Screen/Feed, PT Jobs, Internships, Summer Programs, Profile P
 #### External services
 * [list which APIs or external services will your app use?]
 
-Indeed API
+Indeed API, Firebase.
 
 #### Views, View Controllers, and other Classes
 * Views
@@ -53,6 +53,8 @@ One for each one of my screens.
 #### Data models
 * [list all Parse data models your app will need]
 
+User
+
 [Back to top ^](#)
 
 ---
@@ -64,40 +66,40 @@ One for each one of my screens.
 _planing your app_
 * [goals for the week]
 
-Day 1:
+Monday:
 1- Create a paper prototype.
 2- Continue working on prototype/mockup.
 3- Create all the View Controllers/Views/Storyboards.
 4- Set up all pages with buttons/labels.
 5- Finish set up.
 
-Day 2:
+Tuesday:
 1- Work on login page.
-2- ^
+2- 
 3- Finish login page.
 4- Work on home screen/feed page setup and UI.
 5- Finish home screen.
 
-Day 3:
+Wednesday:
 1- Integrate Indeed API.
-2- ^
-3- ^
-4- ^
-5- ^
+2- 
+3- 
+4- 
+5- 
 
-Day 4:
-1- ^
-2- ^
-3- ^
-4- ^
+Thursday:
+1- 
+2- 
+3- 
+4- 
 5- Finish API.
 
-Day 5:
-1- Start on PT Jobs Page: API and UI.
-2- ^
-3- ^
-4- ^
-5- ^
+Friday:
+1- Start on PT Jobs Page: API and setup.
+2- 
+3- 
+4- 
+5- 
 
 Creating a prototype. Start making all the view controllers, have a rough product finished by the end of this week hopefully.
 
@@ -105,72 +107,73 @@ Creating a prototype. Start making all the view controllers, have a rough produc
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
 
-Day 1:
-1- ^
-2- ^
-3- ^
-4- ^
+Monday:
+1- Continue on PT Jobs page.
+2- 
+3- 
+4- 
 5- Finish PT Jobs page.
 
-Day 2:
-1- ^ Start Internships Page: Work on API and UI
-2- ^
-3- ^
-4- ^
+Tuesday:
+1- Start Internships Page: Work on API and setup.
+2- 
+3- 
+4- 
 5-
 
-Day 3: 
+Wednesday: 
 1- 
-2- ^
-3- ^ Finish Internships Page.
-4- ^ Start Summer Programs page: API and UI.
-5- ^ 
+2- 
+3- Finish Internships Page.
+4- Start Summer Programs page: API and setup.
+5-  
 
-Day 4:
-1- ^
-2- ^
-3- ^ 
-4- ^ 
+Thursday:
+1- 
+2- 
+3-  
+4- 
 5- Finish Summer Programs Page.
 
-Day 5:
+Friday:
 1- Polish all the pages/ test everything thoroughly.
-2- ^
-3- ^
-4- ^
-5- ^
+2- 
+3- 
+4- 
+5- 
+
 #### Week 3
 * [goals for the week]
 
-Day 1:
+Monday:
 1- Work on Profile Page.
 2-
 3-
 4-
 5-
 
-Day 2:
+Tuesday:
 1-
 2-
 3-
 4-
 5- Finish Profile Page.
 
-Day 3:
-1- Work on Settings Page.
+Wednesday:
+1- Start Settings Page.
 2-
 3-
 4-
 5-
 
-Day 4:
-1- 
+Thursday:
+1- Continue on Settings Page.
 2-
 3-
 4-
 5-
 
-Day 5:
+Friday:
 1-
 2-
 3-
