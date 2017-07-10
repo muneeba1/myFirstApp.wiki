@@ -15,7 +15,7 @@ High school and college students.
 #### Experience
 [how will your users interact with this app?]
 
-They will apply to jobs using my app.
+1. Apply to jobs
 
 [Back to top ^](#)
 
@@ -26,7 +26,7 @@ They will apply to jobs using my app.
 #### Screens
 * [list the different screens used in the app]
 
-Login Screen, Home Screen, Settings/Profile, PT Jobs, Internships, Summer Programs.
+Login, PT Jobs, Internships, Summer Programs, Settings/Profile.
 
 #### External services
 * [list which APIs or external services will your app use?]
@@ -68,32 +68,32 @@ Day 1:
 5- Continue working on the login Page.
 
 Day 2:
-1- Finish the login page.
-2- Work on home screen
-3- ^
-4- ^
-5- Finish home screen?
+1- Start the login page.
+2- 
+3- Finish login page.
+4- Start working on API.
+5- 
 
 Day 3:
-1- Work on Settings/Profile Page.
+1- 
+2- 
+3- 
+4- 
+5- Finish integrating API
+
+Day 4:
+1- Start on PT Jobs page.
 2- ^
 3- ^
 4- ^
 5- ^
 
-Day 4:
-1- Continue on Settings/Profile Page.
-2- ^
-3- ^
-4- ^
-5- Finish Settings/Profile Page.
-
 Day 5:
-1- Integrate the Indeed API with my app.
+1- ^
 2- ^
 3- ^
 4- ^
-5- Finish working on the API.
+5- Finish working on PT Jobs page.
 
 Creating a prototype. Start making all the view controllers, have a rough product finished by the end of this week hopefully.
 
@@ -102,21 +102,21 @@ _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
 
 Day 1:
-1- Start on PT Jobs page. 
+1- Start on Internships page. 
 2- ^
 3- ^
 4- ^
 5- ^
 
 Day 2:
-1- Continue on PT Jobs page.
+1- ^
 2- ^
 3- ^
 4- ^
-5- Finish PT Jobs page.
+5- Finish Internships page.
 
 Day 3: 
-1- Start on Internships page.
+1- Start on Summer Programs page.
 2- ^
 3- ^
 4- ^
@@ -124,17 +124,17 @@ Day 3:
 
 Day 4:
 1- ^
-2- Finish Internships page.
-3- Start on Summer Programs Page.
+2- ^ 
+3- ^
 4- ^
-5- ^
+5- Finish SP page.
 
 Day 5:
-1- ^
+1- ^ Polish and test everything throughly
 2- ^
 3- ^
 4- ^
-5- Finish Summer Programs Page.
+5- ^
 
 #### Week 3
 * [goals for the week]
@@ -144,7 +144,7 @@ Work on the UI.
 #### Week 4
 * [goals for the week, should be finishing all core features]
 
-Try to work on any stretches I had planned.
+Finish all core features.
 
 #### Week 5
 _starting the polish_
