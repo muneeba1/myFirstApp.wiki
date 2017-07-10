@@ -5,7 +5,6 @@
 Maybe an Instagram for jobs? Goes well with the Millennials/Social Media theme. 
 Feed would be suggested jobs they could apply for based on their experience/recent searches. PT Jobs, Internships, and Summer Programs tabs. Profile page would be sort of like a LinkedIn page with a settings button.
 
-
 #### Objective
 [explain the goal of the app]
 
@@ -69,7 +68,7 @@ _planing your app_
 Monday:
 1- Create a paper prototype.
 2- Continue working on prototype/mockup.
-3- Create all the View Controllers/Views/Storyboards.
+3- Create all the View Controllers/Storyboards.
 4- Set up all pages with buttons/labels.
 5- Finish set up.
 
