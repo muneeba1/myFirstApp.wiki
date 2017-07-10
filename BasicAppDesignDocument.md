@@ -2,6 +2,9 @@
 
 ### App Design
 
+Maybe an Instagram for jobs? Goes well with the Millennials/Social Media theme. 
+Feed would be suggested jobs they could apply for based on their experience/recent searches. Explore would be the search page/ PT Jobs, Internships, Summer Programs. Profile page would be sort of like a LinkedIn page with a settings button.
+
 #### Objective
 [explain the goal of the app]
 
@@ -60,13 +63,81 @@ All my screens
 _planing your app_
 * [goals for the week]
 
+Day 1:
+1- Create a paper prototype.
+2- Continue working on prototype/mockup.
+3- Create all the View Controllers/Views/Storyboards.
+4- Start working on the login page.
+5- Continue working on the login Page.
+
+Day 2:
+1- Finish the login page.
+2- Work on home screen/feed
+3- ^
+4- ^
+5- Finish home screen?
+
+Day 3:
+1- Work on Settings/Profile Page.
+2- ^
+3- ^
+4- ^
+5- ^
+
+Day 4:
+1- Continue on Settings/Profile Page.
+2- ^
+3- ^
+4- ^
+5- Finish Settings/Profile Page.
+
+Day 5:
+1- Integrate the Indeed API with my app.
+2- ^
+3- ^
+4- ^
+5- Finish working on the API.
+
 Creating a prototype. Start making all the view controllers, have a rough product finished by the end of this week hopefully.
 
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
 
-Make sure all the buttons and everything's working.
+Day 1:
+1- Start on PT Jobs page. 
+2- ^
+3- ^
+4- ^
+5- ^
+
+Day 2:
+1- Continue on PT Jobs page.
+2- ^
+3- ^
+4- ^
+5- Finish PT Jobs page.
+
+Day 3: 
+1- Start on Internships page.
+2- ^
+3- ^
+4- ^
+5- ^
+
+Day 4:
+1- ^
+2- Finish Internships page.
+3- Start on Summer Programs Page.
+4- ^
+5- ^
+
+Day 5:
+1- ^
+2- ^
+3- ^
+4- ^
+5- Finish Summer Programs Page.
 
 #### Week 3
 * [goals for the week]
