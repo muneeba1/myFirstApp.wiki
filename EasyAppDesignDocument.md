@@ -60,79 +60,28 @@ All my screens
 _planing your app_
 * [goals for the week]
 
-Day 1:
-1- Create prototypes/wireframes.
-2- 
-3- 
-4- Create all the View Controllers/Views/Storyboards.
-5- Finish setting up View controllers and storyboards.
-
-Day 2:
-1- Start working on API.
-2- 
-3- 
-4- 
-5- 
-
-Day 3:
-1- 
-2- 
-3- 
-4- 
-5- Finish integrating API
-
-Day 4:
-1- Start on PT Jobs page.
-2- ^
-3- ^
-4- ^
-5- ^
-
-Day 5:
-1- ^
-2- ^
-3- ^
-4- ^
-5- Finish working on PT Jobs page.
-
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
 
 Day 1:
-1- Start on Internships page. 
-2- ^
-3- ^
-4- ^
-5- ^
+-Create Prototype/Wireframe (all day).
 
 Day 2:
-1- ^
-2- ^
-3- ^
-4- ^
-5- Finish Internships page.
+-Set up deliverables: View Controllers, Labels, Buttons (1 hour)
+-Look at the Indeed App, figure out how to make your app different from others (1 hour)
+-Start integrating Indeed API (3 hours).
 
-Day 3: 
-1- Start on Summer Programs page.
-2- ^
-3- ^
-4- ^
-5- ^
+Day 3:
+-Continue on Integrating Indeed API, hopefully finish it (5 hours/all day).
 
 Day 4:
-1- ^
-2- ^ 
-3- ^
-4- ^
-5- Finish SP page.
+-Build/Finish PT Jobs page (add API to this page) (5 hours/all day).
 
 Day 5:
-1- ^ Polish and test everything throughly
-2- ^
-3- ^
-4- ^
-5- ^
+-Build/Finish Internships page (add API) (2 hours).
+-Build/Finish Summer Programs page (add API). (2 hours).
+-Test throughly/Polish all pages (1 hour).
 
 #### Week 3
 * [goals for the week]
