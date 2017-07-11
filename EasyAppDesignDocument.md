@@ -40,7 +40,7 @@ Indeed API
 * View Controllers
   * [list all view controllers you will need]
 
-One for each one of my screens.
+PTJobsViewController, InternshipsViewController, SPViewController
 
 All my screens
 * Other Classes
