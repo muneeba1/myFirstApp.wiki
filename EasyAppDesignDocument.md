@@ -73,8 +73,10 @@ Day 2:
 -Start integrating Indeed API (3 hours).
 
 Day 3:
--Continue on Integrating Indeed API, hopefully finish it (5 hours/all day).
-
+* Working on API
+    * Create initializer for XML (2 hours)
+    * Formulate Alamofire requests (2 hours) Postman
+   
 Day 4:
 -Build/Finish PT Jobs page (add API to this page) (5 hours/all day).
 
